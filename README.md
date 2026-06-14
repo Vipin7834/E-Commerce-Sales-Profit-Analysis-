@@ -27,3 +27,4 @@ Data visualizations were created to communicate insights effectively and highlig
 * Jupyter Notebook
 
 This project demonstrates practical skills in data cleaning, SQL querying, exploratory data analysis, business intelligence, KPI tracking, and data visualization, making it highly relevant for Data Analyst and Data Science roles.
+
